@@ -28,4 +28,4 @@ python make_notebook.py
 python -m jupyter execute assignment1.ipynb      # or run assignment1.py directly
 ```
 `FAST=1 python assignment1.py` runs a 5% debug sample in a few minutes (not used for reported numbers).
-Full run: about 1–1.5 h on an AMD Ryzen 7 5800H (16 threads, 32 GB RAM), CPU-only PyTorch. Peak RAM ≈ 10 GB.
+Full run: about 1–1.5 h on an AMD Ryzen 7 5800H (16 threads, 32 GB RAM), CPU-only PyTorch; the full dataset fits in 32 GB RAM.
