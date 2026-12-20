@@ -17,7 +17,7 @@
 CIC-IDS2017 `GeneratedLabelledFlows.zip` (official CSVs with Flow ID, IPs, ports, Timestamp),
 284 MB zipped, 8 daily CSV files, 3,119,345 lines including 288,602 empty padding rows.
 Source: Canadian Institute for Cybersecurity, UNB (https://www.unb.ca/cic/datasets/ids-2017.html).
-The UNB download page requires a registration form, so the byte-identical zip was taken from the public
+The UNB download page requires a registration form, so the zip was taken from the public
 mirror https://huggingface.co/datasets/bencorn/CICIDS2017 (`csvs/GeneratedLabelledFlows.zip`).
 Unzip it so that the CSVs are in `data/raw/TrafficLabelling /` (the folder name in the zip ends with a space).
 
@@ -26,6 +26,8 @@ Unzip it so that the CSVs are in `data/raw/TrafficLabelling /` (the folder name 
 pip install torch scikit-learn pandas numpy matplotlib seaborn nbformat nbclient ipykernel
 python make_notebook.py
 python -m jupyter execute assignment1.ipynb      # or run assignment1.py directly
+python report/build_report.py                    # report.pdf (HTML printed to PDF with Microsoft Edge)
+python report/build_pptx.py                      # slides.pptx from report/assets/template.pptx
 ```
 `FAST=1 python assignment1.py` runs a 5% debug sample in a few minutes (not used for reported numbers).
-Full run: about 1–1.5 h on an AMD Ryzen 7 5800H (16 threads, 32 GB RAM), CPU-only PyTorch; the full dataset fits in 32 GB RAM.
+Full run: about 1–1.5 h on an AMD Ryzen 7 5800H (16 threads, 32 GB RAM), CPU-only PyTorch.
