@@ -8,5 +8,5 @@ __pycache__/
 Assignment1_DLC-2.pdf
 Deep Learning Reporting.pdf
 Grading Rubrics.pdf
-# build intermediate (report.pdf is the deliverable)
-report/report.html
+# report and slides are submitted separately
+report/
