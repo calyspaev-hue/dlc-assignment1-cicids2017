@@ -1,0 +1,85 @@
+column,decision,reason
+Flow ID,dropped,"identifier / ordering field (host, service or time memorisation)"
+Source IP,dropped,"identifier / ordering field (host, service or time memorisation)"
+Source Port,dropped,"identifier / ordering field (host, service or time memorisation)"
+Destination IP,dropped,"identifier / ordering field (host, service or time memorisation)"
+Destination Port,dropped,"identifier / ordering field (host, service or time memorisation)"
+Timestamp,dropped,"identifier / ordering field (host, service or time memorisation)"
+Bwd PSH Flags,dropped,constant (zero variance) on the full dataset
+Bwd URG Flags,dropped,constant (zero variance) on the full dataset
+Fwd Avg Bytes/Bulk,dropped,constant (zero variance) on the full dataset
+Fwd Avg Packets/Bulk,dropped,constant (zero variance) on the full dataset
+Fwd Avg Bulk Rate,dropped,constant (zero variance) on the full dataset
+Bwd Avg Bytes/Bulk,dropped,constant (zero variance) on the full dataset
+Bwd Avg Packets/Bulk,dropped,constant (zero variance) on the full dataset
+Bwd Avg Bulk Rate,dropped,constant (zero variance) on the full dataset
+Subflow Fwd Packets,dropped,exact copy of another column
+SYN Flag Count,dropped,exact copy of another column
+Subflow Bwd Packets,dropped,exact copy of another column
+Fwd Header Length.1,dropped,exact copy of another column
+CWE Flag Count,dropped,exact copy of another column
+Protocol,retained,flow statistic
+Flow Duration,retained,flow statistic
+Total Fwd Packets,retained,flow statistic
+Total Backward Packets,retained,flow statistic
+Total Length of Fwd Packets,retained,flow statistic
+Total Length of Bwd Packets,retained,flow statistic
+Fwd Packet Length Max,retained,flow statistic
+Fwd Packet Length Min,retained,flow statistic
+Fwd Packet Length Mean,retained,flow statistic
+Fwd Packet Length Std,retained,flow statistic
+Bwd Packet Length Max,retained,flow statistic
+Bwd Packet Length Min,retained,flow statistic
+Bwd Packet Length Mean,retained,flow statistic
+Bwd Packet Length Std,retained,flow statistic
+Flow Bytes/s,retained,flow statistic
+Flow Packets/s,retained,flow statistic
+Flow IAT Mean,retained,flow statistic
+Flow IAT Std,retained,flow statistic
+Flow IAT Max,retained,flow statistic
+Flow IAT Min,retained,flow statistic
+Fwd IAT Total,retained,flow statistic
+Fwd IAT Mean,retained,flow statistic
+Fwd IAT Std,retained,flow statistic
+Fwd IAT Max,retained,flow statistic
+Fwd IAT Min,retained,flow statistic
+Bwd IAT Total,retained,flow statistic
+Bwd IAT Mean,retained,flow statistic
+Bwd IAT Std,retained,flow statistic
+Bwd IAT Max,retained,flow statistic
+Bwd IAT Min,retained,flow statistic
+Fwd PSH Flags,retained,flow statistic
+Fwd URG Flags,retained,"near-constant (>=99.9% one value), kept: may flag rare attacks"
+Fwd Header Length,retained,flow statistic
+Bwd Header Length,retained,flow statistic
+Fwd Packets/s,retained,flow statistic
+Bwd Packets/s,retained,flow statistic
+Min Packet Length,retained,flow statistic
+Max Packet Length,retained,flow statistic
+Packet Length Mean,retained,flow statistic
+Packet Length Std,retained,flow statistic
+Packet Length Variance,retained,flow statistic
+FIN Flag Count,retained,flow statistic
+RST Flag Count,retained,"near-constant (>=99.9% one value), kept: may flag rare attacks"
+PSH Flag Count,retained,flow statistic
+ACK Flag Count,retained,flow statistic
+URG Flag Count,retained,flow statistic
+ECE Flag Count,retained,"near-constant (>=99.9% one value), kept: may flag rare attacks"
+Down/Up Ratio,retained,flow statistic
+Average Packet Size,retained,flow statistic
+Avg Fwd Segment Size,retained,flow statistic
+Avg Bwd Segment Size,retained,flow statistic
+Subflow Fwd Bytes,retained,flow statistic
+Subflow Bwd Bytes,retained,flow statistic
+Init_Win_bytes_forward,retained,flow statistic
+Init_Win_bytes_backward,retained,flow statistic
+act_data_pkt_fwd,retained,flow statistic
+min_seg_size_forward,retained,flow statistic
+Active Mean,retained,flow statistic
+Active Std,retained,flow statistic
+Active Max,retained,flow statistic
+Active Min,retained,flow statistic
+Idle Mean,retained,flow statistic
+Idle Std,retained,flow statistic
+Idle Max,retained,flow statistic
+Idle Min,retained,flow statistic

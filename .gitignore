@@ -1,0 +1,10 @@
+# raw CIC-IDS2017 data (1.2 GB) - see README for the download source
+data/
+# execution logs and Python caches
+run_log.txt
+__pycache__/
+.ipynb_checkpoints/
+# course handouts (not our work)
+Assignment1_DLC-2.pdf
+Deep Learning Reporting.pdf
+Grading Rubrics.pdf

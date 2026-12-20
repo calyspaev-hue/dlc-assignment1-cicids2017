@@ -1,0 +1,1699 @@
+{
+ "hardware": {
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "threads": 16,
+  "ram_gb": 31.4,
+  "python": "3.12.10",
+  "torch": "2.11.0+cpu",
+  "device": "CPU only (PyTorch CPU build; all models timed on the same CPU)"
+ },
+ "raw": {
+  "rows_with_empty": 3119345,
+  "empty_rows_dropped": 288602,
+  "shape_after_empty_drop": [
+   2830743,
+   86
+  ]
+ },
+ "class_counts_raw": {
+  "BENIGN": 2273097,
+  "DoS Hulk": 231073,
+  "PortScan": 158930,
+  "DDoS": 128027,
+  "DoS GoldenEye": 10293,
+  "FTP-Patator": 7938,
+  "SSH-Patator": 5897,
+  "DoS slowloris": 5796,
+  "DoS Slowhttptest": 5499,
+  "Bot": 1966,
+  "Web Attack - Brute Force": 1507,
+  "Web Attack - XSS": 652,
+  "Infiltration": 36,
+  "Web Attack - Sql Injection": 21,
+  "Heartbleed": 11
+ },
+ "nan_inf": {
+  "total_nan": 1358,
+  "total_pos_inf": 4376,
+  "total_neg_inf": 0,
+  "per_column": {
+   "Flow Duration": {
+    "NaN": 0,
+    "+Inf": 0,
+    "-Inf": 0,
+    "negative": 115
+   },
+   "Flow Bytes/s": {
+    "NaN": 1358,
+    "+Inf": 1509,
+    "-Inf": 0,
+    "negative": 85
+   },
+   "Flow Packets/s": {
+    "NaN": 0,
+    "+Inf": 2867,
+    "-Inf": 0,
+    "negative": 115
+   },
+   "Flow IAT Mean": {
+    "NaN": 0,
+    "+Inf": 0,
+    "-Inf": 0,
+    "negative": 115
+   },
+   "Flow IAT Max": {
+    "NaN": 0,
+    "+Inf": 0,
+    "-Inf": 0,
+    "negative": 115
+   },
+   "Flow IAT Min": {
+    "NaN": 0,
+    "+Inf": 0,
+    "-Inf": 0,
+    "negative": 2891
+   },
+   "Fwd IAT Min": {
+    "NaN": 0,
+    "+Inf": 0,
+    "-Inf": 0,
+    "negative": 17
+   },
+   "Fwd Header Length": {
+    "NaN": 0,
+    "+Inf": 0,
+    "-Inf": 0,
+    "negative": 35
+   },
+   "Bwd Header Length": {
+    "NaN": 0,
+    "+Inf": 0,
+    "-Inf": 0,
+    "negative": 22
+   },
+   "Fwd Header Length.1": {
+    "NaN": 0,
+    "+Inf": 0,
+    "-Inf": 0,
+    "negative": 35
+   },
+   "Init_Win_bytes_forward": {
+    "NaN": 0,
+    "+Inf": 0,
+    "-Inf": 0,
+    "negative": 1001189
+   },
+   "Init_Win_bytes_backward": {
+    "NaN": 0,
+    "+Inf": 0,
+    "-Inf": 0,
+    "negative": 1441552
+   },
+   "min_seg_size_forward": {
+    "NaN": 0,
+    "+Inf": 0,
+    "-Inf": 0,
+    "negative": 35
+   }
+  }
+ },
+ "columns": {
+  "constant": [
+   "Bwd PSH Flags",
+   "Bwd URG Flags",
+   "Fwd Avg Bytes/Bulk",
+   "Fwd Avg Packets/Bulk",
+   "Fwd Avg Bulk Rate",
+   "Bwd Avg Bytes/Bulk",
+   "Bwd Avg Packets/Bulk",
+   "Bwd Avg Bulk Rate"
+  ],
+  "near_constant_ge_99.9pct": [
+   "Fwd URG Flags",
+   "RST Flag Count",
+   "CWE Flag Count",
+   "ECE Flag Count"
+  ],
+  "identical_duplicates": [
+   "Subflow Fwd Packets",
+   "SYN Flag Count",
+   "Subflow Bwd Packets",
+   "Fwd Header Length.1",
+   "CWE Flag Count"
+  ]
+ },
+ "duplicates": {
+  "exact_duplicate_rows_features_plus_label": 596376,
+  "full_row_duplicates_including_ids": 203,
+  "rows_with_conflicting_labels": 82868,
+  "conflicting_feature_vectors": 271
+ },
+ "after_dedup": {
+  "rows": 2233825,
+  "class_counts": {
+   "BENIGN": 1897591,
+   "DoS Hulk": 172715,
+   "DDoS": 128013,
+   "DoS GoldenEye": 10286,
+   "FTP-Patator": 5933,
+   "DoS slowloris": 5383,
+   "DoS Slowhttptest": 5228,
+   "SSH-Patator": 3219,
+   "PortScan": 1851,
+   "Web Attack - Brute Force": 1470,
+   "Bot": 1416,
+   "Web Attack - XSS": 652,
+   "Infiltration": 36,
+   "Web Attack - Sql Injection": 21,
+   "Heartbleed": 11
+  }
+ },
+ "n_features_model": 65,
+ "split_sizes": {
+  "train": 1402700,
+  "val": 302420,
+  "test": 307425,
+  "shift": 221280
+ },
+ "split_pct_of_pool": {
+  "train": 69.7,
+  "val": 15.03,
+  "test": 15.28
+ },
+ "overlap": {
+  "train-val": {
+   "capture_blocks": 0,
+   "feature_vectors": 0,
+   "flow_ids": 94074
+  },
+  "train-test": {
+   "capture_blocks": 0,
+   "feature_vectors": 0,
+   "flow_ids": 99302
+  },
+  "train-shift": {
+   "capture_blocks": 0,
+   "feature_vectors": 0,
+   "flow_ids": 28202
+  },
+  "val-test": {
+   "capture_blocks": 0,
+   "feature_vectors": 0,
+   "flow_ids": 42031
+  },
+  "val-shift": {
+   "capture_blocks": 0,
+   "feature_vectors": 0,
+   "flow_ids": 19120
+  },
+  "test-shift": {
+   "capture_blocks": 0,
+   "feature_vectors": 0,
+   "flow_ids": 16981
+  }
+ },
+ "split_class_counts": {
+  "BENIGN": {
+   "train": 1237160,
+   "val": 274576,
+   "test": 292588,
+   "shift": 93267
+  },
+  "Bot": {
+   "train": 950,
+   "val": 227,
+   "test": 239,
+   "shift": 0
+  },
+  "DDoS": {
+   "train": 0,
+   "val": 0,
+   "test": 0,
+   "shift": 128013
+  },
+  "DoS GoldenEye": {
+   "train": 4184,
+   "val": 2016,
+   "test": 4086,
+   "shift": 0
+  },
+  "DoS Hulk": {
+   "train": 143575,
+   "val": 22424,
+   "test": 6716,
+   "shift": 0
+  },
+  "DoS Slowhttptest": {
+   "train": 4240,
+   "val": 24,
+   "test": 964,
+   "shift": 0
+  },
+  "DoS slowloris": {
+   "train": 3560,
+   "val": 833,
+   "test": 990,
+   "shift": 0
+  },
+  "FTP-Patator": {
+   "train": 4161,
+   "val": 952,
+   "test": 820,
+   "shift": 0
+  },
+  "Heartbleed": {
+   "train": 10,
+   "val": 0,
+   "test": 1,
+   "shift": 0
+  },
+  "Infiltration": {
+   "train": 26,
+   "val": 5,
+   "test": 5,
+   "shift": 0
+  },
+  "PortScan": {
+   "train": 1084,
+   "val": 603,
+   "test": 164,
+   "shift": 0
+  },
+  "SSH-Patator": {
+   "train": 2223,
+   "val": 461,
+   "test": 535,
+   "shift": 0
+  },
+  "Web Attack - Brute Force": {
+   "train": 1043,
+   "val": 202,
+   "test": 225,
+   "shift": 0
+  },
+  "Web Attack - Sql Injection": {
+   "train": 21,
+   "val": 0,
+   "test": 0,
+   "shift": 0
+  },
+  "Web Attack - XSS": {
+   "train": 463,
+   "val": 97,
+   "test": 92,
+   "shift": 0
+  }
+ },
+ "prep": {
+  "imputer_fit_rows": 1402700,
+  "pos_rate": {
+   "train": 0.11801525629143794,
+   "val": 0.09207063024932213,
+   "test": 0.048262177766935026,
+   "shift": 0.5785113882863341
+  }
+ },
+ "leakage_audit": {
+  "top10_by_separability": [
+   {
+    "feature": "Bwd Packet Length Std",
+    "label_sep": 0.8519,
+    "burst_eta2": 0.0169
+   },
+   {
+    "feature": "Fwd IAT Max",
+    "label_sep": 0.8427,
+    "burst_eta2": 0.0145
+   },
+   {
+    "feature": "Fwd IAT Std",
+    "label_sep": 0.8266,
+    "burst_eta2": 0.0144
+   },
+   {
+    "feature": "Fwd IAT Mean",
+    "label_sep": 0.8173,
+    "burst_eta2": 0.015
+   },
+   {
+    "feature": "Flow IAT Max",
+    "label_sep": 0.8114,
+    "burst_eta2": 0.0261
+   },
+   {
+    "feature": "Flow IAT Std",
+    "label_sep": 0.8082,
+    "burst_eta2": 0.0138
+   },
+   {
+    "feature": "Packet Length Variance",
+    "label_sep": 0.7971,
+    "burst_eta2": 0.0292
+   },
+   {
+    "feature": "Packet Length Std",
+    "label_sep": 0.7971,
+    "burst_eta2": 0.0292
+   },
+   {
+    "feature": "Fwd Packets/s",
+    "label_sep": 0.7836,
+    "burst_eta2": 0.0281
+   },
+   {
+    "feature": "Max Packet Length",
+    "label_sep": 0.7822,
+    "burst_eta2": 0.0308
+   }
+  ],
+  "top10_by_burst_eta2": [
+   {
+    "feature": "min_seg_size_forward",
+    "label_sep": 0.0782,
+    "burst_eta2": 0.1574
+   },
+   {
+    "feature": "ACK Flag Count",
+    "label_sep": 0.2957,
+    "burst_eta2": 0.0511
+   },
+   {
+    "feature": "Protocol",
+    "label_sep": 0.4862,
+    "burst_eta2": 0.0434
+   },
+   {
+    "feature": "Init_Win_bytes_forward",
+    "label_sep": 0.2192,
+    "burst_eta2": 0.0399
+   },
+   {
+    "feature": "Bwd Packet Length Min",
+    "label_sep": 0.5687,
+    "burst_eta2": 0.0356
+   },
+   {
+    "feature": "Min Packet Length",
+    "label_sep": 0.5797,
+    "burst_eta2": 0.0354
+   },
+   {
+    "feature": "Fwd Packet Length Min",
+    "label_sep": 0.5716,
+    "burst_eta2": 0.0341
+   },
+   {
+    "feature": "Average Packet Size",
+    "label_sep": 0.7525,
+    "burst_eta2": 0.0323
+   },
+   {
+    "feature": "Packet Length Mean",
+    "label_sep": 0.7527,
+    "burst_eta2": 0.0317
+   },
+   {
+    "feature": "URG Flag Count",
+    "label_sep": 0.0774,
+    "burst_eta2": 0.0314
+   }
+  ],
+  "eta2_null": 0.0011865895976184144,
+  "n_blocks_benign_train": 1469,
+  "ablation_group": [
+   "Bwd Packet Length Min",
+   "Min Packet Length",
+   "Fwd Packet Length Min",
+   "Average Packet Size",
+   "Packet Length Mean",
+   "Init_Win_bytes_forward",
+   "Init_Win_bytes_backward"
+  ]
+ },
+ "lr_tuning": [
+  {
+   "C": 0.001,
+   "val_pr_auc": 0.8660758344575301,
+   "fit_s": 6.428077599999597
+  },
+  {
+   "C": 0.01,
+   "val_pr_auc": 0.8888781446007668,
+   "fit_s": 11.941933299999619
+  },
+  {
+   "C": 0.1,
+   "val_pr_auc": 0.8923777598387549,
+   "fit_s": 18.042225600000165
+  },
+  {
+   "C": 1.0,
+   "val_pr_auc": 0.8974568325893756,
+   "fit_s": 37.0924227000005
+  },
+  {
+   "C": 10.0,
+   "val_pr_auc": 0.8984070812512658,
+   "fit_s": 37.860086599999704
+  },
+  {
+   "C": 100.0,
+   "val_pr_auc": 0.8974751270366601,
+   "fit_s": 42.02303519999987
+  }
+ ],
+ "lr_best_C": 10.0,
+ "hgb_tuning": [
+  {
+   "learning_rate": 0.05,
+   "max_depth": 6,
+   "min_samples_leaf": 20,
+   "val_pr_auc": 0.9967651807853903,
+   "fit_s": 27.816731699999764
+  },
+  {
+   "learning_rate": 0.05,
+   "max_depth": 6,
+   "min_samples_leaf": 200,
+   "val_pr_auc": 0.9969141960373327,
+   "fit_s": 26.893885200000113
+  },
+  {
+   "learning_rate": 0.05,
+   "max_depth": null,
+   "min_samples_leaf": 20,
+   "val_pr_auc": 0.9981186233467956,
+   "fit_s": 33.33756489999996
+  },
+  {
+   "learning_rate": 0.05,
+   "max_depth": null,
+   "min_samples_leaf": 200,
+   "val_pr_auc": 0.9982320559008402,
+   "fit_s": 33.482289700000365
+  },
+  {
+   "learning_rate": 0.1,
+   "max_depth": 6,
+   "min_samples_leaf": 20,
+   "val_pr_auc": 0.9966002429507201,
+   "fit_s": 26.405179899999894
+  },
+  {
+   "learning_rate": 0.1,
+   "max_depth": 6,
+   "min_samples_leaf": 200,
+   "val_pr_auc": 0.9968368615231233,
+   "fit_s": 26.993676299999606
+  },
+  {
+   "learning_rate": 0.1,
+   "max_depth": null,
+   "min_samples_leaf": 20,
+   "val_pr_auc": 0.9961346244083586,
+   "fit_s": 33.59510169999976
+  },
+  {
+   "learning_rate": 0.1,
+   "max_depth": null,
+   "min_samples_leaf": 200,
+   "val_pr_auc": 0.9972269485253092,
+   "fit_s": 33.228491400000166
+  }
+ ],
+ "hgb_best": {
+  "learning_rate": 0.05,
+  "max_depth": null,
+  "min_samples_leaf": 200
+ },
+ "ablation_flagged": {
+  "features_removed": [
+   "Bwd Packet Length Min",
+   "Min Packet Length",
+   "Fwd Packet Length Min",
+   "Average Packet Size",
+   "Packet Length Mean",
+   "Init_Win_bytes_forward",
+   "Init_Win_bytes_backward"
+  ],
+  "test_pr_auc_with": 0.992204267835478,
+  "test_pr_auc_without": 0.9763196216174936
+ },
+ "mlp_tuning": [
+  {
+   "lr": 0.001,
+   "weight_decay": 0.0001,
+   "val_pr_auc": 0.994628337812504,
+   "epochs_run": 10,
+   "train_s": 352.27510840000014,
+   "curve": [
+    0.9859778100469121,
+    0.9873487147194402,
+    0.9923997322216523,
+    0.9919692786390993,
+    0.9931230018560288,
+    0.9943107211170166,
+    0.994628337812504,
+    0.9937994673124604,
+    0.9939890359152057,
+    0.993989648564161
+   ]
+  },
+  {
+   "lr": 0.001,
+   "weight_decay": 0.01,
+   "val_pr_auc": 0.9946075561562947,
+   "epochs_run": 10,
+   "train_s": 352.4880821000006,
+   "curve": [
+    0.9854153621598843,
+    0.9877860336004611,
+    0.9906014848234865,
+    0.9914401423552124,
+    0.9929433729931929,
+    0.9937858226465638,
+    0.9946075561562947,
+    0.9936171389354174,
+    0.993952874485816,
+    0.9939248358880045
+   ]
+  },
+  {
+   "lr": 0.003,
+   "weight_decay": 0.0001,
+   "val_pr_auc": 0.9931944113266481,
+   "epochs_run": 10,
+   "train_s": 351.38530100000025,
+   "curve": [
+    0.9855364115530866,
+    0.9832295228440506,
+    0.9917837773183824,
+    0.992275107428641,
+    0.9898850458778766,
+    0.9931944113266481,
+    0.9918571643824996,
+    0.990694707093043,
+    0.9908505432369459,
+    0.9905300672619591
+   ]
+  },
+  {
+   "lr": 0.003,
+   "weight_decay": 0.01,
+   "val_pr_auc": 0.9943268430708301,
+   "epochs_run": 10,
+   "train_s": 352.39084510000066,
+   "curve": [
+    0.9835548252455882,
+    0.9818801776626788,
+    0.9929438303561626,
+    0.9933677378434822,
+    0.990969250412243,
+    0.9943268430708301,
+    0.9935066215107748,
+    0.9915654071528233,
+    0.9905951985926986,
+    0.9914765186649228
+   ]
+  }
+ ],
+ "mlp_best_hp": {
+  "lr": 0.001,
+  "weight_decay": 0.0001
+ },
+ "mlp_params": 141441,
+ "mlp_history": {
+  "42": [
+   {
+    "epoch": 1,
+    "train_loss": 0.09376998381074772,
+    "val_loss": 0.12093760073184967,
+    "val_pr_auc": 0.9859778100469121
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.033701143674486046,
+    "val_loss": 0.1239708960056305,
+    "val_pr_auc": 0.9883282148567974
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.028532408987520987,
+    "val_loss": 0.10839235037565231,
+    "val_pr_auc": 0.990000961032628
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.026114276231823545,
+    "val_loss": 0.09232110530138016,
+    "val_pr_auc": 0.9918335070186554
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.024504850084914053,
+    "val_loss": 0.07176630944013596,
+    "val_pr_auc": 0.9928023381634619
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.02402515529980189,
+    "val_loss": 0.09322511404752731,
+    "val_pr_auc": 0.9934198784513181
+   },
+   {
+    "epoch": 7,
+    "train_loss": 0.02318032621612839,
+    "val_loss": 0.06977857649326324,
+    "val_pr_auc": 0.9944567572287343
+   },
+   {
+    "epoch": 8,
+    "train_loss": 0.021976979427810336,
+    "val_loss": 0.08381541073322296,
+    "val_pr_auc": 0.9933112969563772
+   },
+   {
+    "epoch": 9,
+    "train_loss": 0.021331293846732782,
+    "val_loss": 0.09550290554761887,
+    "val_pr_auc": 0.9911480160455753
+   },
+   {
+    "epoch": 10,
+    "train_loss": 0.02071016824092691,
+    "val_loss": 0.0695546567440033,
+    "val_pr_auc": 0.9937731749608438
+   },
+   {
+    "epoch": 11,
+    "train_loss": 0.02008093259884442,
+    "val_loss": 0.08605801314115524,
+    "val_pr_auc": 0.9934057445250982
+   },
+   {
+    "epoch": 12,
+    "train_loss": 0.019190361689423757,
+    "val_loss": 0.10478080064058304,
+    "val_pr_auc": 0.9911471887121319
+   }
+  ],
+  "1024": [
+   {
+    "epoch": 1,
+    "train_loss": 0.08350006621781135,
+    "val_loss": 0.13304410874843597,
+    "val_pr_auc": 0.9886024930385677
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.03309887068726586,
+    "val_loss": 0.09365484863519669,
+    "val_pr_auc": 0.987822286464196
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.02806668577335311,
+    "val_loss": 0.1049119159579277,
+    "val_pr_auc": 0.9915993608593389
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.026155789875977605,
+    "val_loss": 0.07073891907930374,
+    "val_pr_auc": 0.9927916738847519
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.024556435388421616,
+    "val_loss": 0.08499879390001297,
+    "val_pr_auc": 0.9927267729432195
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.024153340275314336,
+    "val_loss": 0.07532411813735962,
+    "val_pr_auc": 0.9934225002939338
+   },
+   {
+    "epoch": 7,
+    "train_loss": 0.023065208436963334,
+    "val_loss": 0.09357531368732452,
+    "val_pr_auc": 0.992860721974047
+   },
+   {
+    "epoch": 8,
+    "train_loss": 0.022891656878610344,
+    "val_loss": 0.12707524001598358,
+    "val_pr_auc": 0.9891260138164972
+   },
+   {
+    "epoch": 9,
+    "train_loss": 0.021957300114953643,
+    "val_loss": 0.08358946442604065,
+    "val_pr_auc": 0.9930588115741436
+   },
+   {
+    "epoch": 10,
+    "train_loss": 0.02086511904633635,
+    "val_loss": 0.0898464247584343,
+    "val_pr_auc": 0.992436378960959
+   },
+   {
+    "epoch": 11,
+    "train_loss": 0.02019480940553402,
+    "val_loss": 0.06853297352790833,
+    "val_pr_auc": 0.9940240261462646
+   },
+   {
+    "epoch": 12,
+    "train_loss": 0.02039394519228278,
+    "val_loss": 0.07467363774776459,
+    "val_pr_auc": 0.9937850028007533
+   },
+   {
+    "epoch": 13,
+    "train_loss": 0.019020275384946727,
+    "val_loss": 0.07374595105648041,
+    "val_pr_auc": 0.9942836437082574
+   },
+   {
+    "epoch": 14,
+    "train_loss": 0.018854794419224722,
+    "val_loss": 0.07818435877561569,
+    "val_pr_auc": 0.9946154193823667
+   },
+   {
+    "epoch": 15,
+    "train_loss": 0.01705327899336609,
+    "val_loss": 0.10115258395671844,
+    "val_pr_auc": 0.9929053487676048
+   },
+   {
+    "epoch": 16,
+    "train_loss": 0.017089648351314678,
+    "val_loss": 0.10860170423984528,
+    "val_pr_auc": 0.9916100159410789
+   },
+   {
+    "epoch": 17,
+    "train_loss": 0.01646487288096808,
+    "val_loss": 0.08550338447093964,
+    "val_pr_auc": 0.9937475093662455
+   },
+   {
+    "epoch": 18,
+    "train_loss": 0.014722008210592066,
+    "val_loss": 0.09880577027797699,
+    "val_pr_auc": 0.9934346653881513
+   },
+   {
+    "epoch": 19,
+    "train_loss": 0.01392854951864393,
+    "val_loss": 0.1026352122426033,
+    "val_pr_auc": 0.9933317618379441
+   }
+  ],
+  "2026": [
+   {
+    "epoch": 1,
+    "train_loss": 0.08633732535208997,
+    "val_loss": 0.19914978742599487,
+    "val_pr_auc": 0.9771247219859646
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.03431249134149582,
+    "val_loss": 0.11329375207424164,
+    "val_pr_auc": 0.9846437483205056
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.029716598198318154,
+    "val_loss": 0.09706230461597443,
+    "val_pr_auc": 0.9920495780434031
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.02634604060791479,
+    "val_loss": 0.07642218470573425,
+    "val_pr_auc": 0.9939025123245551
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.025124331911886514,
+    "val_loss": 0.08473137021064758,
+    "val_pr_auc": 0.9924341584379363
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.024131802672047148,
+    "val_loss": 0.0762319564819336,
+    "val_pr_auc": 0.9934982472813396
+   },
+   {
+    "epoch": 7,
+    "train_loss": 0.023077389013701804,
+    "val_loss": 0.08794306218624115,
+    "val_pr_auc": 0.9924810797212986
+   },
+   {
+    "epoch": 8,
+    "train_loss": 0.022365058685487653,
+    "val_loss": 0.068431556224823,
+    "val_pr_auc": 0.9940312330244445
+   },
+   {
+    "epoch": 9,
+    "train_loss": 0.021900809559480566,
+    "val_loss": 0.06611749529838562,
+    "val_pr_auc": 0.9951620962576472
+   },
+   {
+    "epoch": 10,
+    "train_loss": 0.021113796879405212,
+    "val_loss": 0.09468428790569305,
+    "val_pr_auc": 0.9917226887203057
+   },
+   {
+    "epoch": 11,
+    "train_loss": 0.02007142808651915,
+    "val_loss": 0.07842076569795609,
+    "val_pr_auc": 0.9942477268958665
+   },
+   {
+    "epoch": 12,
+    "train_loss": 0.019387078086069487,
+    "val_loss": 0.09044679999351501,
+    "val_pr_auc": 0.9932404093755414
+   },
+   {
+    "epoch": 13,
+    "train_loss": 0.01908866122139255,
+    "val_loss": 0.1030920222401619,
+    "val_pr_auc": 0.9925822551211145
+   },
+   {
+    "epoch": 14,
+    "train_loss": 0.018750881473611824,
+    "val_loss": 0.07138831913471222,
+    "val_pr_auc": 0.9945254459572885
+   }
+  ]
+ },
+ "ablation_residual": {
+  "budget_epochs": 10,
+  "val_pr_auc_residual": 0.994628337812504,
+  "val_pr_auc_plain": 0.9930908017498833,
+  "val_pr_auc_curve_residual": [
+   0.9859778100469121,
+   0.9873487147194402,
+   0.9923997322216523,
+   0.9919692786390993,
+   0.9931230018560288,
+   0.9943107211170166,
+   0.994628337812504,
+   0.9937994673124604,
+   0.9939890359152057,
+   0.993989648564161
+  ],
+  "val_pr_auc_curve_plain": [
+   0.9774451531709412,
+   0.9864746566602847,
+   0.990227756523648,
+   0.9911631043789757,
+   0.9908999123209193,
+   0.9919234854519664,
+   0.9930908017498833,
+   0.9928441018055322,
+   0.9923453180798305,
+   0.9926116586549222
+  ]
+ },
+ "thresholds": {
+  "LogReg": 0.7890976487650149,
+  "HGB": 0.007507308174899282,
+  "MLP s42": 0.19314676523208618,
+  "MLP s1024": 0.1287607103586197,
+  "MLP s2026": 0.13715359568595886
+ },
+ "mlp_at_0.5_vs_locked_val": {
+  "at_0.5": {
+   "pr_auc": 0.9944567572287343,
+   "precision": 0.9562805070758859,
+   "recall": 0.9780203993679069,
+   "macro_f1": 0.9818214022443748,
+   "weighted_f1": 0.9938904968046406,
+   "fpr": 0.004534263737544432,
+   "tp": 27232,
+   "fp": 1245,
+   "fn": 612,
+   "tn": 273331
+  },
+  "locked": {
+   "pr_auc": 0.9944567572287343,
+   "precision": 0.9088433566898018,
+   "recall": 0.9829047550639276,
+   "macro_f1": 0.9692672860825691,
+   "weighted_f1": 0.9895356414997147,
+   "fpr": 0.0099972320960317,
+   "tp": 27368,
+   "fp": 2745,
+   "fn": 476,
+   "tn": 271831
+  }
+ },
+ "test_table": {
+  "LogReg": {
+   "pr_auc": [
+    0.6307258431289384,
+    0.0
+   ],
+   "precision": [
+    0.7669416309909157,
+    0.0
+   ],
+   "recall": [
+    0.49504616836287657,
+    0.0
+   ],
+   "macro_f1": [
+    0.7926173774394086,
+    0.0
+   ],
+   "weighted_f1": [
+    0.9651030180400855,
+    0.0
+   ],
+   "fpr": [
+    0.007628474168455302,
+    0.0
+   ],
+   "tp": [
+    7345.0,
+    0.0
+   ],
+   "fp": [
+    2232.0,
+    0.0
+   ],
+   "fn": [
+    7492.0,
+    0.0
+   ],
+   "tn": [
+    290356.0,
+    0.0
+   ],
+   "train_s": [
+    38.444297000000006,
+    0.0
+   ],
+   "infer_ms_per_1k": [
+    0.19233081239030855,
+    0.0
+   ],
+   "params": 66
+  },
+  "HGB": {
+   "pr_auc": [
+    0.9924442293818035,
+    0.0005305149648260406
+   ],
+   "precision": [
+    0.8514090856004182,
+    0.014786949244476601
+   ],
+   "recall": [
+    0.9866325178045875,
+    0.0008549031740666782
+   ],
+   "macro_f1": [
+    0.9546262696423597,
+    0.004682806322000674
+   ],
+   "weighted_f1": [
+    0.9913446665575929,
+    0.0009276274642739598
+   ],
+   "fpr": [
+    0.008748365164212705,
+    0.0010018700709902649
+   ],
+   "tp": [
+    14638.666666666666,
+    12.684198393626966
+   ],
+   "fp": [
+    2559.6666666666665,
+    293.1351603308996
+   ],
+   "fn": [
+    198.33333333333334,
+    12.684198393626966
+   ],
+   "tn": [
+    290028.3333333333,
+    293.1351603308996
+   ],
+   "train_s": [
+    32.16720223333323,
+    0.6633033134003878
+   ],
+   "infer_ms_per_1k": [
+    5.502321541838153,
+    0.0
+   ],
+   "params": null
+  },
+  "MLP": {
+   "pr_auc": [
+    0.9790076938780805,
+    0.001694443018058094
+   ],
+   "precision": [
+    0.8017011097514829,
+    0.00262727138937824
+   ],
+   "recall": [
+    0.9682325717238435,
+    0.0030936752273400376
+   ],
+   "macro_f1": [
+    0.935108985730602,
+    0.0014724106078419466
+   ],
+   "weighted_f1": [
+    0.9874896986962236,
+    0.00028428950371071145
+   ],
+   "fpr": [
+    0.012144494419912414,
+    0.0001656671301043551
+   ],
+   "tp": [
+    14365.666666666666,
+    45.900859348043674
+   ],
+   "fp": [
+    3553.3333333333335,
+    48.472214262972926
+   ],
+   "fn": [
+    471.3333333333333,
+    45.90085934804368
+   ],
+   "tn": [
+    289034.6666666667,
+    48.472214262972926
+   ],
+   "train_s": [
+    525.271174066666,
+    103.82575066840914
+   ],
+   "infer_ms_per_1k": [
+    2.147473367486366,
+    0.0
+   ],
+   "params": 141441
+  }
+ },
+ "session_audit": {
+  "test_rows_linked_to_train": 39631,
+  "test_share_linked": 0.12891274294543384,
+  "test_attacks_linked": 5012,
+  "test_attack_share_linked": 0.3378041383028914,
+  "val_rows_linked_to_train": 52976,
+  "clean_test_rows": 267794,
+  "clean_test_attacks": 9825
+ },
+ "session_clean_test": {
+  "LogReg": {
+   "pr_auc": [
+    0.6548601745064168,
+    0.0
+   ],
+   "precision": [
+    0.7373887240356082,
+    1.1102230246251565e-16
+   ],
+   "recall": [
+    0.5564376590330788,
+    0.0
+   ],
+   "macro_f1": [
+    0.8110479541614759,
+    0.0
+   ],
+   "weighted_f1": [
+    0.9748641235579522,
+    1.1102230246251565e-16
+   ],
+   "fpr": [
+    0.0075474184882679705,
+    0.0
+   ],
+   "tp": [
+    5467.0,
+    0.0
+   ],
+   "fp": [
+    1947.0,
+    0.0
+   ],
+   "fn": [
+    4358.0,
+    0.0
+   ],
+   "tn": [
+    256022.0,
+    0.0
+   ]
+  },
+  "MLP": {
+   "pr_auc": [
+    0.9770957836864516,
+    0.0030418806771959285
+   ],
+   "precision": [
+    0.7725961891183015,
+    0.006352006001992376
+   ],
+   "recall": [
+    0.9634944868532654,
+    0.0026086354926875208
+   ],
+   "macro_f1": [
+    0.9257061368744482,
+    0.002331930766012195
+   ],
+   "weighted_f1": [
+    0.9888721641876188,
+    0.00036901554603640087
+   ],
+   "fpr": [
+    0.010803623691218713,
+    0.0003767261760053748
+   ],
+   "tp": [
+    9466.333333333334,
+    25.629843715654783
+   ],
+   "fp": [
+    2787.0,
+    97.1836748979306
+   ],
+   "fn": [
+    358.6666666666667,
+    25.629843715654783
+   ],
+   "tn": [
+    255182.0,
+    97.1836748979306
+   ]
+  },
+  "HGB": {
+   "pr_auc": [
+    0.9895263043300732,
+    0.0006952351450919088
+   ],
+   "precision": [
+    0.8371386835066486,
+    0.015969426379090292
+   ],
+   "recall": [
+    0.9842917726887191,
+    0.0009631938637203498
+   ],
+   "macro_f1": [
+    0.9503652368923162,
+    0.005046814587538062
+   ],
+   "weighted_f1": [
+    0.9926822062042064,
+    0.000776709356546014
+   ],
+   "fpr": [
+    0.007308371677733887,
+    0.0008370845512621588
+   ],
+   "tp": [
+    9670.666666666666,
+    9.463379711052259
+   ],
+   "fp": [
+    1885.3333333333333,
+    215.94186460454787
+   ],
+   "fn": [
+    154.33333333333334,
+    9.463379711052259
+   ],
+   "tn": [
+    256083.66666666666,
+    215.9418646045479
+   ]
+  }
+ },
+ "shift": {
+  "LogReg": {
+   "test": {
+    "pr_auc": 0.6307258431289384,
+    "precision": 0.7669416309909157,
+    "recall": 0.49504616836287657,
+    "macro_f1": 0.7926173774394086,
+    "weighted_f1": 0.9651030180400855,
+    "fpr": 0.007628474168455302,
+    "tp": 7345,
+    "fp": 2232,
+    "fn": 7492,
+    "tn": 290356
+   },
+   "shift": {
+    "pr_auc": 0.9612003884141813,
+    "precision": 0.9939295232454841,
+    "recall": 0.5768398522025107,
+    "macro_f1": 0.7513307523746557,
+    "weighted_f1": 0.7479828053544424,
+    "fpr": 0.00483557957262483,
+    "tp": 73843,
+    "fp": 451,
+    "fn": 54170,
+    "tn": 92816
+   }
+  },
+  "HGB": {
+   "test": {
+    "pr_auc": 0.992204267835478,
+    "precision": 0.8398024804777217,
+    "recall": 0.9857787962526117,
+    "macro_f1": 0.9509016591421927,
+    "weighted_f1": 0.9906069447910012,
+    "fpr": 0.009535592710569129,
+    "tp": 14626,
+    "fp": 2790,
+    "fn": 211,
+    "tn": 289798
+   },
+   "shift": {
+    "pr_auc": 0.9438000014937981,
+    "precision": 0.8500115090921828,
+    "recall": 0.6634794903642599,
+    "macro_f1": 0.7373528885389874,
+    "weighted_f1": 0.7385930433865672,
+    "fpr": 0.16068920411292312,
+    "tp": 84934,
+    "fp": 14987,
+    "fn": 43079,
+    "tn": 78280
+   }
+  },
+  "MLP_mean_std": {
+   "test": {
+    "pr_auc": [
+     0.9790076938780805,
+     0.001694443018058094
+    ],
+    "precision": [
+     0.8017011097514829,
+     0.00262727138937824
+    ],
+    "recall": [
+     0.9682325717238435,
+     0.0030936752273400376
+    ],
+    "macro_f1": [
+     0.935108985730602,
+     0.0014724106078419466
+    ],
+    "weighted_f1": [
+     0.9874896986962236,
+     0.00028428950371071145
+    ],
+    "fpr": [
+     0.012144494419912414,
+     0.0001656671301043551
+    ],
+    "tp": [
+     14365.666666666666,
+     45.900859348043674
+    ],
+    "fp": [
+     3553.3333333333335,
+     48.472214262972926
+    ],
+    "fn": [
+     471.3333333333333,
+     45.90085934804368
+    ],
+    "tn": [
+     289034.6666666667,
+     48.472214262972926
+    ]
+   },
+   "shift": {
+    "pr_auc": [
+     0.9462301344527843,
+     0.00981458460414444
+    ],
+    "precision": [
+     0.9859199004363951,
+     0.002612933984991981
+    ],
+    "recall": [
+     0.5178041813461655,
+     0.06446919722051898
+    ],
+    "macro_f1": [
+     0.7119478339586394,
+     0.040432666880657206
+    ],
+    "weighted_f1": [
+     0.7063863448055386,
+     0.04305984722549081
+    ],
+    "fpr": [
+     0.010189384598339533,
+     0.0025299507816422544
+    ],
+    "tp": [
+     66285.66666666667,
+     8252.895343790296
+    ],
+    "fp": [
+     950.3333333333334,
+     235.9609195514282
+    ],
+    "fn": [
+     61727.333333333336,
+     8252.895343790296
+    ],
+    "tn": [
+     92316.66666666667,
+     235.9609195514282
+    ]
+   }
+  }
+ },
+ "per_class_test": {
+  "Heartbleed": {
+   "LogReg": 0.0,
+   "HGB": 1.0,
+   "MLP s42": 1.0,
+   "support": 1
+  },
+  "Infiltration": {
+   "LogReg": 0.0,
+   "HGB": 1.0,
+   "MLP s42": 0.8,
+   "support": 5
+  },
+  "Web Attack - XSS": {
+   "LogReg": 0.021739130434782608,
+   "HGB": 1.0,
+   "MLP s42": 0.967391304347826,
+   "support": 92
+  },
+  "PortScan": {
+   "LogReg": 0.21951219512195122,
+   "HGB": 1.0,
+   "MLP s42": 0.975609756097561,
+   "support": 164
+  },
+  "Web Attack - Brute Force": {
+   "LogReg": 0.0,
+   "HGB": 1.0,
+   "MLP s42": 0.9288888888888889,
+   "support": 225
+  },
+  "Bot": {
+   "LogReg": 0.02092050209205021,
+   "HGB": 0.9874476987447699,
+   "MLP s42": 0.8702928870292888,
+   "support": 239
+  },
+  "SSH-Patator": {
+   "LogReg": 0.16822429906542055,
+   "HGB": 0.9981308411214953,
+   "MLP s42": 0.8504672897196262,
+   "support": 535
+  },
+  "FTP-Patator": {
+   "LogReg": 0.6109756097560975,
+   "HGB": 1.0,
+   "MLP s42": 1.0,
+   "support": 820
+  },
+  "DoS Slowhttptest": {
+   "LogReg": 0.9180497925311203,
+   "HGB": 1.0,
+   "MLP s42": 1.0,
+   "support": 964
+  },
+  "DoS slowloris": {
+   "LogReg": 0.8838383838383839,
+   "HGB": 0.998989898989899,
+   "MLP s42": 1.0,
+   "support": 990
+  },
+  "DoS GoldenEye": {
+   "LogReg": 0.8056779246206559,
+   "HGB": 0.977484092021537,
+   "MLP s42": 0.9801762114537445,
+   "support": 4086
+  },
+  "DoS Hulk": {
+   "LogReg": 0.2470220369267421,
+   "HGB": 0.98302561048243,
+   "MLP s42": 0.9560750446694462,
+   "support": 6716
+  },
+  "BENIGN": {
+   "LogReg": 0.9923715258315446,
+   "HGB": 0.9904644072894309,
+   "MLP s42": 0.987815631536495,
+   "support": 292588
+  }
+ },
+ "case1_missed_attacks": {
+  "missed_by_class": {
+   "DoS Hulk": 295,
+   "DoS GoldenEye": 81,
+   "SSH-Patator": 80,
+   "Bot": 31,
+   "Web Attack - Brute Force": 16,
+   "PortScan": 4,
+   "Web Attack - XSS": 3,
+   "Infiltration": 1
+  },
+  "geometry": {
+   "DoS Hulk": {
+    "missed": 295,
+    "detected": 6421,
+    "train_support": 143575,
+    "median_dist_to_benign": 0.823799729347229,
+    "median_dist_to_same_class": 1.0836002826690674,
+    "frac_closer_to_benign": 0.9728813559322034,
+    "median_score_missed": 0.010791309177875519
+   },
+   "DoS GoldenEye": {
+    "missed": 81,
+    "detected": 4005,
+    "train_support": 4184,
+    "median_dist_to_benign": 0.045474544167518616,
+    "median_dist_to_same_class": 1.6736302375793457,
+    "frac_closer_to_benign": 0.7407407407407407,
+    "median_score_missed": 0.027110908180475235
+   },
+   "SSH-Patator": {
+    "missed": 80,
+    "detected": 455,
+    "train_support": 2223,
+    "median_dist_to_benign": 0.009526743553578854,
+    "median_dist_to_same_class": 0.0037969350814819336,
+    "frac_closer_to_benign": 0.0625,
+    "median_score_missed": 0.0226232148706913
+   },
+   "Bot": {
+    "missed": 31,
+    "detected": 208,
+    "train_support": 950,
+    "median_dist_to_benign": 0.007800563704222441,
+    "median_dist_to_same_class": 0.0051442701369524,
+    "frac_closer_to_benign": 0.3225806451612903,
+    "median_score_missed": 0.03638320788741112
+   }
+  }
+ },
+ "case2_false_positives": {
+  "n_fp": 3565,
+  "median_profile": {
+   "false positives": {
+    "Flow Duration": 224.0,
+    "Total Fwd Packets": 2.0,
+    "Total Backward Packets": 0.0,
+    "Total Length of Fwd Packets": 0.0,
+    "Flow Packets/s": 9132.420091,
+    "Init_Win_bytes_forward": 340.0,
+    "Init_Win_bytes_backward": -1.0
+   },
+   "true negatives (benign)": {
+    "Flow Duration": 50479.0,
+    "Total Fwd Packets": 2.0,
+    "Total Backward Packets": 2.0,
+    "Total Length of Fwd Packets": 74.0,
+    "Flow Packets/s": 66.1091462,
+    "Init_Win_bytes_forward": 0.0,
+    "Init_Win_bytes_backward": -1.0
+   },
+   "true positives (attacks)": {
+    "Flow Duration": 3002539.0,
+    "Total Fwd Packets": 5.0,
+    "Total Backward Packets": 1.0,
+    "Total Length of Fwd Packets": 6.0,
+    "Flow Packets/s": 4.450027410000001,
+    "Init_Win_bytes_forward": 284.0,
+    "Init_Win_bytes_backward": 0.0
+   }
+  },
+  "top_dst_ports": {
+   "443": 1777,
+   "80": 650,
+   "8080": 107,
+   "389": 10,
+   "22": 8
+  },
+  "share_in_top5_blocks": 0.14782608695652175,
+  "top_blocks": {
+   "Fri 07.07 13:36": 264,
+   "Tue 04.07 13:48": 71,
+   "Fri 07.07 14:57": 66,
+   "Thu 06.07 09:41": 65,
+   "Mon 03.07 13:25": 61
+  }
+ },
+ "case3_disagreement": {
+  "n_disagree": 4967,
+  "table": {
+   "BENIGN": {
+    "HGB right / MLP wrong": 2684,
+    "MLP right / HGB wrong": 1909
+   },
+   "Bot": {
+    "HGB right / MLP wrong": 29,
+    "MLP right / HGB wrong": 1
+   },
+   "DoS GoldenEye": {
+    "HGB right / MLP wrong": 21,
+    "MLP right / HGB wrong": 32
+   },
+   "DoS Hulk": {
+    "HGB right / MLP wrong": 184,
+    "MLP right / HGB wrong": 3
+   },
+   "DoS slowloris": {
+    "HGB right / MLP wrong": 0,
+    "MLP right / HGB wrong": 1
+   },
+   "Infiltration": {
+    "HGB right / MLP wrong": 1,
+    "MLP right / HGB wrong": 0
+   },
+   "PortScan": {
+    "HGB right / MLP wrong": 4,
+    "MLP right / HGB wrong": 0
+   },
+   "SSH-Patator": {
+    "HGB right / MLP wrong": 79,
+    "MLP right / HGB wrong": 0
+   },
+   "Web Attack - Brute Force": {
+    "HGB right / MLP wrong": 16,
+    "MLP right / HGB wrong": 0
+   },
+   "Web Attack - XSS": {
+    "HGB right / MLP wrong": 3,
+    "MLP right / HGB wrong": 0
+   }
+  }
+ },
+ "case3_examples": [
+  {
+   "Flow Duration": 226530.0,
+   "Total Fwd Packets": 5.0,
+   "Total Backward Packets": 2.0,
+   "Total Length of Fwd Packets": 0.0,
+   "Flow Packets/s": 30.90098442,
+   "Init_Win_bytes_forward": 65535.0,
+   "Init_Win_bytes_backward": 8192.0,
+   "Label": "BENIGN",
+   "MLP score": 0.9996907711029053,
+   "HGB score": 0.00018996040175761297,
+   "gap": 0.9995008107011477
+  },
+  {
+   "Flow Duration": 12363.0,
+   "Total Fwd Packets": 5.0,
+   "Total Backward Packets": 2.0,
+   "Total Length of Fwd Packets": 0.0,
+   "Flow Packets/s": 566.2056135,
+   "Init_Win_bytes_forward": 65535.0,
+   "Init_Win_bytes_backward": 8192.0,
+   "Label": "BENIGN",
+   "MLP score": 0.9993908405303955,
+   "HGB score": 0.00041518443331154027,
+   "gap": 0.9989756560970839
+  },
+  {
+   "Flow Duration": 21009.0,
+   "Total Fwd Packets": 1.0,
+   "Total Backward Packets": 2.0,
+   "Total Length of Fwd Packets": 6.0,
+   "Flow Packets/s": 142.7959446,
+   "Init_Win_bytes_forward": 0.0,
+   "Init_Win_bytes_backward": 343.0,
+   "Label": "BENIGN",
+   "MLP score": 0.9993497729301453,
+   "HGB score": 0.0006438650970423177,
+   "gap": 0.998705907833103
+  },
+  {
+   "Flow Duration": 1505.0,
+   "Total Fwd Packets": 5.0,
+   "Total Backward Packets": 2.0,
+   "Total Length of Fwd Packets": 0.0,
+   "Flow Packets/s": 4651.162791,
+   "Init_Win_bytes_forward": 65535.0,
+   "Init_Win_bytes_backward": 8192.0,
+   "Label": "BENIGN",
+   "MLP score": 0.9991379976272583,
+   "HGB score": 0.0013407902204528835,
+   "gap": 0.9977972074068054
+  },
+  {
+   "Flow Duration": 1366.0,
+   "Total Fwd Packets": 5.0,
+   "Total Backward Packets": 2.0,
+   "Total Length of Fwd Packets": 0.0,
+   "Flow Packets/s": 5124.450952,
+   "Init_Win_bytes_forward": 65535.0,
+   "Init_Win_bytes_backward": 8192.0,
+   "Label": "BENIGN",
+   "MLP score": 0.9991301894187927,
+   "HGB score": 0.0013407902204528835,
+   "gap": 0.9977893991983399
+  },
+  {
+   "Flow Duration": 1793.0,
+   "Total Fwd Packets": 5.0,
+   "Total Backward Packets": 2.0,
+   "Total Length of Fwd Packets": 0.0,
+   "Flow Packets/s": 3904.071389,
+   "Init_Win_bytes_forward": 65535.0,
+   "Init_Win_bytes_backward": 8192.0,
+   "Label": "BENIGN",
+   "MLP score": 0.9991212487220764,
+   "HGB score": 0.0013407902204528835,
+   "gap": 0.9977804585016236
+  }
+ ]
+}
